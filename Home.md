@@ -1,6 +1,6 @@
 # PRs awaiting merging
 
-* https://github.com/jellyfin/jellyfin/pull/8914
+* [Augment tag searching to consider individual ItemValues instead of the delimited tags field #8914](https://github.com/jellyfin/jellyfin/pull/8914)
 
 
 # Things that bug me that I haven't made PRs for
